@@ -1,0 +1,40 @@
+/* .c {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+} */
+ .c{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+ }
+ .v{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+ }
+  .u{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+ }
+
+.red{
+  background-color: brown;
+  color: azure;
+}
+.green{
+  background-color:rgb(47, 255, 50);
+  color: black;
+  
+}
+
+.yo{
+  background-color:yellow;
+  color: black;
+}

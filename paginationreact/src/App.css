@@ -1,0 +1,15 @@
+.productList{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.product{
+  width:260px;
+}
+img{
+  width:100%;
+}
+.pagination{
+  position: fixed;
+  top:650px;
+  left: 500px;
+}

@@ -1,0 +1,20 @@
+*{
+  padding: 20px;
+  margin: 10px;
+}
+.Appy{
+background-color:aqua;
+color:black;
+}
+.Appy2{
+  background-color: rgb(8, 81, 42);
+  color:rgb(241, 8, 8);
+}
+.btn{
+  background-color: rgb(15, 250, 62);
+  color: rgb(0, 0, 0);
+}
+.btn2{
+  background-color: rgb(225, 54, 11);
+  color: rgb(0, 0, 0);
+}
