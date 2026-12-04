@@ -12,7 +12,7 @@ const App = () => {
     e.preventDefault();
 
     const apikey = "1cca0c72";
-    const url = `https://www.omdbapi.com/?apikey=${apikey}&s=${encodeURIComponent(search)}`;;
+    const url = `https://www.omdbapi.com/?apikey=${apikey}&s=${encodeURIComponent(search)}`;
 
     try {
       setLoading(true);
@@ -64,4 +64,5 @@ const App = () => {
     </div>
   );
 };
+
 export default App;
